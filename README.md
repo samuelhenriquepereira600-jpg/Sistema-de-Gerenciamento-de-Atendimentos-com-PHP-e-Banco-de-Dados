@@ -18,5 +18,5 @@ Para utilizar e conhecer o projeto do SGA, deve-se primeiramente importar o arqu
 # Informações Acadêmicas
 Professor: Adalberto Maranhão; Instituição: EEEP Doutor José Iran Costa; Disciplinas: Programação Web, Gerenciamento de Conteúdo, Design Gráfico e Banco de Dados.
 
-# Desenvolvedores do Sistema:
+# Desenvolvedores do Sistema
 Ana Luiza Duarte Fiuza Sátiro, Evellyn Vitória Alves da Costa, Leonardo Lima de Sousa, Samuel Henrique Pereira e Thiago Batista Pereira. 
